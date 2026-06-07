@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "name": "realvirtual-Library",
+  "entries": [
+    {
+      "id": "realvirtual-library-pallethandling-chainconveyor-1m-glb",
+      "name": "ChainConveyor 1m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/ChainConveyor-1m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-chainconveyor-2m-glb",
+      "name": "ChainConveyor 2m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/ChainConveyor-2m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-chainconveyor-3m-glb",
+      "name": "ChainConveyor 3m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/ChainConveyor-3m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-chaintransfer-glb",
+      "name": "ChainTransfer",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/ChainTransfer.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-europallet-glb",
+      "name": "Europallet",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/Europallet.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-europalletempty-glb",
+      "name": "EuropalletEmpty",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/EuropalletEmpty.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-europalletloaded-glb",
+      "name": "EuropalletLoaded",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/EuropalletLoaded.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-rollconveyor-1m-glb",
+      "name": "RollConveyor 1m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/RollConveyor-1m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-rollconveyor-2m-glb",
+      "name": "RollConveyor 2m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/RollConveyor-2m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-rollconveyor-3m-glb",
+      "name": "RollConveyor 3m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/RollConveyor-3m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-rollconveyor2m-glb",
+      "name": "RollConveyor2m",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/RollConveyor2m.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    },
+    {
+      "id": "realvirtual-library-pallethandling-turntable-glb",
+      "name": "Turntable",
+      "category": "custom",
+      "glbUrl": "https://raw.githubusercontent.com/game4automation/realvirtual-Library/main/PalletHandling/Turntable.glb",
+      "thumbnailUrl": "",
+      "collections": [
+        "PalletHandling"
+      ]
+    }
+  ]
+}
